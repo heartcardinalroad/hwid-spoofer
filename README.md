@@ -2,7 +2,7 @@ markdown
 
 # HWID Spoofer
 
-![Download](https://img.shields.io/badge/Download-Latest_Test_Build-blue?style=for-the-badge)
+[![Download](https://img.shields.io/badge/Download-Latest_Test_Build-blue?style=for-the-badge)](../../releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Open-source hardware identifier manager for Windows 10 and 11 (x64).
