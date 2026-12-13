@@ -21,7 +21,7 @@ CMake, you can download the ready-to-use test build directly from this page.
 [**👉 Click here to go to the Releases page 👈**](../../releases/latest)
 
 **How to use:**
-1. Download the latest `hwid_spoofer.exe` file from the Releases page.
+1. Download the latest `hwid_spoofer.zip` file from the Releases page.
 2. **Before running, back up your original identifiers** (see [Backup](#-backup--restore)).
 3. Right-click the `.exe` and select **Run as Administrator**.
 4. Reboot your PC.
